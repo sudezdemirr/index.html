@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vakalar</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/img-comparison-slider@8/dist/styles.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/img-comparison-slider@8/dist/index.js"></script>
+  <style>
+    body { margin: 0; padding: 20px; font-family: sans-serif; background: #f6f4ef; }
+    .wrap { max-width: 520px; margin: 0 auto; display: grid; gap: 28px; }
+    .card img-comparison-slider { width: 100%; border-radius: 16px; overflow: hidden; display: block; }
+    .card img { width: 100%; height: auto; display: block; object-fit: cover; }
+    .tarih { margin-top: 8px; font-size: 14px; color: #555; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <img-comparison-slider>
+        <img slot="first" src="once.jpg" alt="Oncesi" />
+        <img slot="second" src="sonra.jpg" alt="Sonrasi" />
+      </img-comparison-slider>
+      <div class="tarih">11.08.2026 - 26.08.2026</div>
+    </div>
+  </div>
+</body>
+</html>
